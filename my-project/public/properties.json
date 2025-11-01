@@ -1,0 +1,295 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
+    "location": "Chennai, Tamil Nadu",
+    "type": "rent",
+    "proptype":"House",
+    "bedrooms": 2,
+    "amount": 18000,
+    "name":"Beautiful Family House",
+    "description":"This modern building features spacious interiors, high-quality finishes, and state-of-the-art amenities. ",
+    "video": "/videos/video.mp4",
+    "date": "2023-10-01",
+    "area": "1200 sqft",
+    "Furnishing": "Furnished",
+    "Deposit": "2 Months Rent",
+    "overview" :"This beautiful family house is located in a serene neighborhood, offering a perfect blend of comfort and convenience. With spacious rooms, modern amenities, and a well-maintained garden, it's an ideal home for families looking for a peaceful living.",
+    "map":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62507.14825443433!2d79.69207964863284!3d11.715876400000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a549824a617279f%3A0x1309c36b78041c4!2sAgarwal%20Sweets%20and%20Snacks!5e0!3m2!1sen!2sin!4v1760608304268!5m2!1sen!2sin",
+     "sampimg":[
+       "/img/sampimg1.png",
+       "/img/sampimg2.png",
+       "/img/sampimg3.png",
+       "/img/sampimg4.png"
+  ],
+     "features":[
+        "3 Bedrooms",
+        "2 Bathrooms",
+        "1 Kitchen",
+        "1 Living Room",
+        "1 Dining Area",
+        "1 Balcony",
+        "1 Parking Space",
+        "24/7 Security",
+        "Clubhouse"
+     ]
+    
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "location": "Bangalore, Karnataka",
+    "type": "buy",
+    "bedrooms": 3,
+    "amount": 7800000,
+    "status":"completed"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914",
+    "location": "Coimbatore, Tamil Nadu",
+    "type": "lease",
+    "bedrooms": 2,
+    "amount": 25000,
+    "status":"completed"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1599423300746-b62533397364",
+    "location": "Hyderabad, Telangana",
+    "type": "rent",
+    "bedrooms": 1,
+    "amount": 12000,
+    "status":"completed"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1600585154207-6b7d5b3d58c7",
+    "location": "Delhi",
+    "type": "buy",
+    "bedrooms": 4,
+    "amount": 12500000,
+    "status":"completed"
+  },
+  {
+    "id": 6,
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f",
+    "location": "Pune, Maharashtra",
+    "type": "lease",
+    "bedrooms": 3,
+    "amount": 32000,
+    "status":"completed"
+  },
+  {
+    "id": 7,
+    "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994",
+    "location": "Mumbai, Maharashtra",
+    "type": "rent",
+    "bedrooms": 2,
+    "amount": 40000,
+    "status":"completed"
+  },
+  {
+    "id": 8,
+    "image": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+    "location": "Kochi, Kerala",
+    "type": "buy",
+    "bedrooms": 3,
+    "amount": 6800000,
+    "status":"completed"
+  },
+  {
+    "id": 9,
+    "image": "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6",
+    "location": "Madurai, Tamil Nadu",
+    "type": "lease",
+    "bedrooms": 1,
+    "amount": 15000,
+    "status":"ongoing"
+  },
+  {
+    "id": 10,
+    "image": "https://images.unsplash.com/photo-1554995207-c18c203602cb",
+    "location": "Chennai, Tamil Nadu",
+    "type": "buy",
+    "bedrooms": 2,
+    "amount": 5500000,
+    "status":"ongoing"
+  },
+  {
+    "id": 11,
+    "image": "https://images.unsplash.com/photo-1599423300746-b62533397364",
+    "location": "Trichy, Tamil Nadu",
+    "type": "rent",
+    "bedrooms": 1,
+    "amount": 10000,
+    "status":"ongoing"
+  },
+  {
+    "id": 12,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "location": "Bangalore, Karnataka",
+    "type": "lease",
+    "bedrooms": 2,
+    "amount": 28000,
+    "status":"ongoing"
+  },
+  {
+    "id": 13,
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f",
+    "location": "Hyderabad, Telangana",
+    "type": "buy",
+    "bedrooms": 3,
+    "amount": 7200000,
+    "status":"ongoing"
+  },
+  {
+    "id": 14,
+    "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994",
+    "location": "Pune, Maharashtra",
+    "type": "rent",
+    "bedrooms": 2,
+    "amount": 25000,
+    "status":"ongoing"
+  },
+  {
+    "id": 15,
+    "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
+    "location": "Delhi",
+    "type": "lease",
+    "bedrooms": 3,
+    "amount": 38000,
+    "status":"ongoing"
+  },
+  {
+    "id": 16,
+    "image": "https://images.unsplash.com/photo-1600585154207-6b7d5b3d58c7",
+    "location": "Chennai, Tamil Nadu",
+    "type": "rent",
+    "bedrooms": 3,
+    "amount": 22000,
+    "status":"ongoing"
+  },
+  {
+    "id": 17,
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914",
+    "location": "Kochi, Kerala",
+    "type": "lease",
+    "bedrooms": 1,
+    "amount": 18000,
+    "status":"ongoing"
+  },
+  {
+    "id": 18,
+    "image": "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6",
+    "location": "Hyderabad, Telangana",
+    "type": "buy",
+    "bedrooms": 4,
+    "amount": 8900000,
+    "status":"completed"
+  },
+  {
+    "id": 19,
+    "image": "https://images.unsplash.com/photo-1554995207-c18c203602cb",
+    "location": "Bangalore, Karnataka",
+    "type": "rent",
+    "bedrooms": 1,
+    "amount": 15000,
+    "status":"future"
+  },
+  {
+    "id": 20,
+    "image": "https://images.unsplash.com/photo-1599423300746-b62533397364",
+    "location": "Pune, Maharashtra",
+    "type": "lease",
+    "bedrooms": 2,
+    "amount": 26000,
+     "status":"future"
+  },
+  {
+    "id": 21,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "location": "Madurai, Tamil Nadu",
+    "type": "buy",
+    "bedrooms": 3,
+    "amount": 6000000,
+     "status":"future"
+  },
+  {
+    "id": 22,
+    "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994",
+    "location": "Coimbatore, Tamil Nadu",
+    "type": "rent",
+    "bedrooms": 2,
+    "amount": 19000,
+     "status":"future"
+  },
+  {
+    "id": 23,
+    "image": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+    "location": "Trichy, Tamil Nadu",
+    "type": "lease",
+    "bedrooms": 3,
+    "amount": 27000,
+     "status":"future"
+  },
+  {
+    "id": 24,
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914",
+    "location": "Kochi, Kerala",
+    "type": "buy",
+    "bedrooms": 4,
+    "amount": 7500000,
+     "status":"future"
+  },
+  {
+    "id": 25,
+    "image": "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6",
+    "location": "Mumbai, Maharashtra",
+    "type": "rent",
+    "bedrooms": 3,
+    "amount": 45000,
+     "status":"future"
+  },
+  {
+    "id": 26,
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f",
+    "location": "Delhi",
+    "type": "lease",
+    "bedrooms": 1,
+    "amount": 20000,
+     "status":"future"
+  },
+  {
+    "id": 27,
+    "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
+    "location": "Hyderabad, Telangana",
+    "type": "buy",
+    "bedrooms": 2,
+    "amount": 6400000
+  },
+  {
+    "id": 28,
+    "image": "https://images.unsplash.com/photo-1600585154207-6b7d5b3d58c7",
+    "location": "Pune, Maharashtra",
+    "type": "rent",
+    "bedrooms": 1,
+    "amount": 18000
+  },
+  {
+    "id": 29,
+    "image": "https://images.unsplash.com/photo-1554995207-c18c203602cb",
+    "location": "Chennai, Tamil Nadu",
+    "type": "lease",
+    "bedrooms": 3,
+    "amount": 29000
+  },
+  {
+    "id": 30,
+    "image": "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6",
+    "location": "Bangalore, Karnataka",
+    "type": "buy",
+    "bedrooms": 4,
+    "amount": 9100000
+  }
+]
